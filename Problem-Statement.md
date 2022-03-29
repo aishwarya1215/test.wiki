@@ -1,0 +1,1 @@
+Identify each page in the scanned pdf as to what kind of document it contains (Is it a Bank Statement or ITR or ekyc doc like PAN, Aadhar etc).  Use Text Based ML Classification techniques for this purpose. 
